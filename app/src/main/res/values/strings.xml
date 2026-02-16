@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Ycompass</string>
+    <string name="hint_prelim_grade">Enter Prelim Grade</string>
+    <string name="hint_midterm_grade">Enter Midterm Grade</string>
+    <string name="hint_prefinal_grade">Enter Prefinal Grade</string>
+    <string name="hint_final_grade">Enter Final Grade</string>
+    <string name="Compute">Compute</string>
+    <string name="Clear">Clear</string>
+    <string name="Average">Average: </string>
+    <string name="Result">Result:</string>
+    <string name="average_text">Average: %1$.2f</string>
+    <string name="result_text">Result: %1$s</string>
+    <string name="average_clear">Average:</string>
+    <string name="result_clear">Result:</string>
+</resources>
